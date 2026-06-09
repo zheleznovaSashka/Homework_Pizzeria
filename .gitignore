@@ -1,0 +1,6 @@
+pycache/
+*.pyc
+.idea/
+.vscode/
+.venv/
+orders.txt
